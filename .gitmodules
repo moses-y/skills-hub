@@ -1,0 +1,244 @@
+[submodule "agent-skills"]
+	path = agent-skills
+	url = https://github.com/moses-y/agent-skills.git
+	branch = main
+[submodule "agent_skills"]
+	path = agent_skills
+	url = https://github.com/moses-y/agent_skills.git
+	branch = master
+[submodule "agentskills"]
+	path = agentskills
+	url = https://github.com/moses-y/agentskills.git
+	branch = main
+[submodule "agent-skillz"]
+	path = agent-skillz
+	url = https://github.com/moses-y/agent-skillz.git
+	branch = main
+[submodule "ai-design-skills"]
+	path = ai-design-skills
+	url = https://github.com/moses-y/ai-design-skills.git
+	branch = main
+[submodule "ai-image-prompts-skill"]
+	path = ai-image-prompts-skill
+	url = https://github.com/moses-y/ai-image-prompts-skill.git
+	branch = main
+[submodule "AI-research-SKILLs"]
+	path = AI-research-SKILLs
+	url = https://github.com/moses-y/AI-research-SKILLs.git
+	branch = main
+[submodule "anatomy-skill"]
+	path = anatomy-skill
+	url = https://github.com/moses-y/anatomy-skill.git
+	branch = main
+[submodule "andrej-karpathy-skills"]
+	path = andrej-karpathy-skills
+	url = https://github.com/moses-y/andrej-karpathy-skills.git
+	branch = main
+[submodule "android-reverse-engineering-skill"]
+	path = android-reverse-engineering-skill
+	url = https://github.com/moses-y/android-reverse-engineering-skill.git
+	branch = master
+[submodule "Anthropic-Cybersecurity-Skills"]
+	path = Anthropic-Cybersecurity-Skills
+	url = https://github.com/moses-y/Anthropic-Cybersecurity-Skills.git
+	branch = main
+[submodule "Apify-agent-skills"]
+	path = Apify-agent-skills
+	url = https://github.com/moses-y/Apify-agent-skills.git
+	branch = main
+[submodule "appllama-skills"]
+	path = appllama-skills
+	url = https://github.com/moses-y/appllama-skills.git
+	branch = main
+[submodule "awesome-agent-skills"]
+	path = awesome-agent-skills
+	url = https://github.com/moses-y/awesome-agent-skills.git
+	branch = main
+[submodule "Awesome-finance-skills"]
+	path = Awesome-finance-skills
+	url = https://github.com/moses-y/Awesome-finance-skills.git
+	branch = main
+[submodule "axton-obsidian-visual-skills"]
+	path = axton-obsidian-visual-skills
+	url = https://github.com/moses-y/axton-obsidian-visual-skills.git
+	branch = main
+[submodule "book-to-skill"]
+	path = book-to-skill
+	url = https://github.com/moses-y/book-to-skill.git
+	branch = master
+[submodule "brooklyn-skills"]
+	path = brooklyn-skills
+	url = https://github.com/moses-y/brooklyn-skills.git
+	branch = main
+[submodule "BrowserSkill"]
+	path = BrowserSkill
+	url = https://github.com/moses-y/BrowserSkill.git
+	branch = main
+[submodule "cad-skill"]
+	path = cad-skill
+	url = https://github.com/moses-y/cad-skill.git
+	branch = main
+[submodule "cashu-skill"]
+	path = cashu-skill
+	url = https://github.com/moses-y/cashu-skill.git
+	branch = main
+[submodule "ClaudeSkills"]
+	path = ClaudeSkills
+	url = https://github.com/moses-y/ClaudeSkills.git
+	branch = main
+[submodule "cyclomatic-complexity-skill"]
+	path = cyclomatic-complexity-skill
+	url = https://github.com/moses-y/cyclomatic-complexity-skill.git
+	branch = master
+[submodule "dbt-agent-skills"]
+	path = dbt-agent-skills
+	url = https://github.com/moses-y/dbt-agent-skills.git
+	branch = main
+[submodule "developer-skill-pack"]
+	path = developer-skill-pack
+	url = https://github.com/moses-y/developer-skill-pack.git
+	branch = main
+[submodule "drawio-skill"]
+	path = drawio-skill
+	url = https://github.com/moses-y/drawio-skill.git
+	branch = main
+[submodule "elasticsearch-skill"]
+	path = elasticsearch-skill
+	url = https://github.com/moses-y/elasticsearch-skill.git
+	branch = main
+[submodule "flyai-skill"]
+	path = flyai-skill
+	url = https://github.com/moses-y/flyai-skill.git
+	branch = main
+[submodule "Grafanaskills"]
+	path = Grafanaskills
+	url = https://github.com/moses-y/Grafanaskills.git
+	branch = main
+[submodule "inkworks-skill"]
+	path = inkworks-skill
+	url = https://github.com/moses-y/inkworks-skill.git
+	branch = main
+[submodule "Interface-skills"]
+	path = Interface-skills
+	url = https://github.com/moses-y/Interface-skills.git
+	branch = main
+[submodule "last30days-skill"]
+	path = last30days-skill
+	url = https://github.com/moses-y/last30days-skill.git
+	branch = main
+[submodule "lich-skills"]
+	path = lich-skills
+	url = https://github.com/moses-y/lich-skills.git
+	branch = main
+[submodule "medical-research-skills"]
+	path = medical-research-skills
+	url = https://github.com/moses-y/medical-research-skills.git
+	branch = main
+[submodule "Memento-Skills"]
+	path = Memento-Skills
+	url = https://github.com/moses-y/Memento-Skills.git
+	branch = main
+[submodule "mercury-agent-skills"]
+	path = mercury-agent-skills
+	url = https://github.com/moses-y/mercury-agent-skills.git
+	branch = main
+[submodule "npxskillui"]
+	path = npxskillui
+	url = https://github.com/moses-y/npxskillui.git
+	branch = main
+[submodule "obsidian-skills"]
+	path = obsidian-skills
+	url = https://github.com/moses-y/obsidian-skills.git
+	branch = main
+[submodule "okf-skills"]
+	path = okf-skills
+	url = https://github.com/moses-y/okf-skills.git
+	branch = main
+[submodule "opc-skills"]
+	path = opc-skills
+	url = https://github.com/moses-y/opc-skills.git
+	branch = main
+[submodule "openskills"]
+	path = openskills
+	url = https://github.com/moses-y/openskills.git
+	branch = main
+[submodule "playwright-skill"]
+	path = playwright-skill
+	url = https://github.com/moses-y/playwright-skill.git
+	branch = main
+[submodule "prod-UAE-Corporate-Tax-Skill"]
+	path = prod-UAE-Corporate-Tax-Skill
+	url = https://github.com/moses-y/prod-UAE-Corporate-Tax-Skill.git
+	branch = main
+[submodule "Remotion-skills"]
+	path = Remotion-skills
+	url = https://github.com/moses-y/Remotion-skills.git
+	branch = main
+[submodule "ResumeSkills"]
+	path = ResumeSkills
+	url = https://github.com/moses-y/ResumeSkills.git
+	branch = main
+[submodule "SciAgent-Skills"]
+	path = SciAgent-Skills
+	url = https://github.com/moses-y/SciAgent-Skills.git
+	branch = main
+[submodule "scientific-agent-skills"]
+	path = scientific-agent-skills
+	url = https://github.com/moses-y/scientific-agent-skills.git
+	branch = main
+[submodule "security-audit-skill"]
+	path = security-audit-skill
+	url = https://github.com/moses-y/security-audit-skill.git
+	branch = main
+[submodule "skill-foundry"]
+	path = skill-foundry
+	url = https://github.com/moses-y/skill-foundry.git
+	branch = main
+[submodule "SkillNet"]
+	path = SkillNet
+	url = https://github.com/moses-y/SkillNet.git
+	branch = main
+[submodule "skills"]
+	path = skills
+	url = https://github.com/moses-y/skills.git
+	branch = main
+[submodule "skills-"]
+	path = skills-
+	url = https://github.com/moses-y/skills-.git
+	branch = main
+[submodule "skillsz"]
+	path = skillsz
+	url = https://github.com/moses-y/skillsz.git
+	branch = main
+[submodule "skillz"]
+	path = skillz
+	url = https://github.com/moses-y/skillz.git
+	branch = main
+[submodule "spark-cli-skills"]
+	path = spark-cli-skills
+	url = https://github.com/moses-y/spark-cli-skills.git
+	branch = main
+[submodule "startup-skill"]
+	path = startup-skill
+	url = https://github.com/moses-y/startup-skill.git
+	branch = main
+[submodule "SwiftUI-Agent-Skill"]
+	path = SwiftUI-Agent-Skill
+	url = https://github.com/moses-y/SwiftUI-Agent-Skill.git
+	branch = main
+[submodule "threejs-skills"]
+	path = threejs-skills
+	url = https://github.com/moses-y/threejs-skills.git
+	branch = main
+[submodule "ui-ux-pro-max-skill"]
+	path = ui-ux-pro-max-skill
+	url = https://github.com/moses-y/ui-ux-pro-max-skill.git
+	branch = main
+[submodule "x-research-skill"]
+	path = x-research-skill
+	url = https://github.com/moses-y/x-research-skill.git
+	branch = main
+[submodule "youtube-skills"]
+	path = youtube-skills
+	url = https://github.com/moses-y/youtube-skills.git
+	branch = main

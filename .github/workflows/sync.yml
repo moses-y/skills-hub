@@ -1,0 +1,26 @@
+name: Sync members
+
+# Runs after the portfolio's 05:00 UTC fork sync, so pointers land on fresh commits.
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh submodules
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/sync-members.sh
+      - name: Commit if changed
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet || { git commit -m "sync: refresh skill members"; git push; }
