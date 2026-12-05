@@ -138,6 +138,10 @@
 	path = Memento-Skills
 	url = https://github.com/moses-y/Memento-Skills.git
 	branch = main
+[submodule "mengto-skills"]
+	path = mengto-skills
+	url = https://github.com/moses-y/mengto-skills.git
+	branch = main
 [submodule "mercury-agent-skills"]
 	path = mercury-agent-skills
 	url = https://github.com/moses-y/mercury-agent-skills.git
@@ -225,6 +229,10 @@
 [submodule "SwiftUI-Agent-Skill"]
 	path = SwiftUI-Agent-Skill
 	url = https://github.com/moses-y/SwiftUI-Agent-Skill.git
+	branch = main
+[submodule "taste-skill"]
+	path = taste-skill
+	url = https://github.com/moses-y/taste-skill.git
 	branch = main
 [submodule "threejs-skills"]
 	path = threejs-skills
