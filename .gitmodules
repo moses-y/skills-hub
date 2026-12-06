@@ -1,6 +1,66 @@
+[submodule "AI-research-SKILLs"]
+	path = AI-research-SKILLs
+	url = https://github.com/moses-y/AI-research-SKILLs.git
+	branch = main
+[submodule "Anthropic-Cybersecurity-Skills"]
+	path = Anthropic-Cybersecurity-Skills
+	url = https://github.com/moses-y/Anthropic-Cybersecurity-Skills.git
+	branch = main
+[submodule "Apify-agent-skills"]
+	path = Apify-agent-skills
+	url = https://github.com/moses-y/Apify-agent-skills.git
+	branch = main
+[submodule "Awesome-finance-skills"]
+	path = Awesome-finance-skills
+	url = https://github.com/moses-y/Awesome-finance-skills.git
+	branch = main
+[submodule "BrowserSkill"]
+	path = BrowserSkill
+	url = https://github.com/moses-y/BrowserSkill.git
+	branch = main
+[submodule "ClaudeSkills"]
+	path = ClaudeSkills
+	url = https://github.com/moses-y/ClaudeSkills.git
+	branch = main
+[submodule "Grafanaskills"]
+	path = Grafanaskills
+	url = https://github.com/moses-y/Grafanaskills.git
+	branch = main
+[submodule "Interface-skills"]
+	path = Interface-skills
+	url = https://github.com/moses-y/Interface-skills.git
+	branch = main
+[submodule "Memento-Skills"]
+	path = Memento-Skills
+	url = https://github.com/moses-y/Memento-Skills.git
+	branch = main
+[submodule "Remotion-skills"]
+	path = Remotion-skills
+	url = https://github.com/moses-y/Remotion-skills.git
+	branch = main
+[submodule "ResumeSkills"]
+	path = ResumeSkills
+	url = https://github.com/moses-y/ResumeSkills.git
+	branch = main
+[submodule "SciAgent-Skills"]
+	path = SciAgent-Skills
+	url = https://github.com/moses-y/SciAgent-Skills.git
+	branch = main
+[submodule "SkillNet"]
+	path = SkillNet
+	url = https://github.com/moses-y/SkillNet.git
+	branch = main
+[submodule "SwiftUI-Agent-Skill"]
+	path = SwiftUI-Agent-Skill
+	url = https://github.com/moses-y/SwiftUI-Agent-Skill.git
+	branch = main
 [submodule "agent-skills"]
 	path = agent-skills
 	url = https://github.com/moses-y/agent-skills.git
+	branch = main
+[submodule "agent-skillz"]
+	path = agent-skillz
+	url = https://github.com/moses-y/agent-skillz.git
 	branch = main
 [submodule "agent_skills"]
 	path = agent_skills
@@ -10,10 +70,6 @@
 	path = agentskills
 	url = https://github.com/moses-y/agentskills.git
 	branch = main
-[submodule "agent-skillz"]
-	path = agent-skillz
-	url = https://github.com/moses-y/agent-skillz.git
-	branch = main
 [submodule "ai-design-skills"]
 	path = ai-design-skills
 	url = https://github.com/moses-y/ai-design-skills.git
@@ -21,10 +77,6 @@
 [submodule "ai-image-prompts-skill"]
 	path = ai-image-prompts-skill
 	url = https://github.com/moses-y/ai-image-prompts-skill.git
-	branch = main
-[submodule "AI-research-SKILLs"]
-	path = AI-research-SKILLs
-	url = https://github.com/moses-y/AI-research-SKILLs.git
 	branch = main
 [submodule "anatomy-skill"]
 	path = anatomy-skill
@@ -38,14 +90,6 @@
 	path = android-reverse-engineering-skill
 	url = https://github.com/moses-y/android-reverse-engineering-skill.git
 	branch = master
-[submodule "Anthropic-Cybersecurity-Skills"]
-	path = Anthropic-Cybersecurity-Skills
-	url = https://github.com/moses-y/Anthropic-Cybersecurity-Skills.git
-	branch = main
-[submodule "Apify-agent-skills"]
-	path = Apify-agent-skills
-	url = https://github.com/moses-y/Apify-agent-skills.git
-	branch = main
 [submodule "appllama-skills"]
 	path = appllama-skills
 	url = https://github.com/moses-y/appllama-skills.git
@@ -53,10 +97,6 @@
 [submodule "awesome-agent-skills"]
 	path = awesome-agent-skills
 	url = https://github.com/moses-y/awesome-agent-skills.git
-	branch = main
-[submodule "Awesome-finance-skills"]
-	path = Awesome-finance-skills
-	url = https://github.com/moses-y/Awesome-finance-skills.git
 	branch = main
 [submodule "axton-obsidian-visual-skills"]
 	path = axton-obsidian-visual-skills
@@ -70,10 +110,6 @@
 	path = brooklyn-skills
 	url = https://github.com/moses-y/brooklyn-skills.git
 	branch = main
-[submodule "BrowserSkill"]
-	path = BrowserSkill
-	url = https://github.com/moses-y/BrowserSkill.git
-	branch = main
 [submodule "cad-skill"]
 	path = cad-skill
 	url = https://github.com/moses-y/cad-skill.git
@@ -81,10 +117,6 @@
 [submodule "cashu-skill"]
 	path = cashu-skill
 	url = https://github.com/moses-y/cashu-skill.git
-	branch = main
-[submodule "ClaudeSkills"]
-	path = ClaudeSkills
-	url = https://github.com/moses-y/ClaudeSkills.git
 	branch = main
 [submodule "cyclomatic-complexity-skill"]
 	path = cyclomatic-complexity-skill
@@ -110,17 +142,9 @@
 	path = flyai-skill
 	url = https://github.com/moses-y/flyai-skill.git
 	branch = main
-[submodule "Grafanaskills"]
-	path = Grafanaskills
-	url = https://github.com/moses-y/Grafanaskills.git
-	branch = main
 [submodule "inkworks-skill"]
 	path = inkworks-skill
 	url = https://github.com/moses-y/inkworks-skill.git
-	branch = main
-[submodule "Interface-skills"]
-	path = Interface-skills
-	url = https://github.com/moses-y/Interface-skills.git
 	branch = main
 [submodule "last30days-skill"]
 	path = last30days-skill
@@ -133,10 +157,6 @@
 [submodule "medical-research-skills"]
 	path = medical-research-skills
 	url = https://github.com/moses-y/medical-research-skills.git
-	branch = main
-[submodule "Memento-Skills"]
-	path = Memento-Skills
-	url = https://github.com/moses-y/Memento-Skills.git
 	branch = main
 [submodule "mengto-skills"]
 	path = mengto-skills
@@ -174,18 +194,6 @@
 	path = prod-UAE-Corporate-Tax-Skill
 	url = https://github.com/moses-y/prod-UAE-Corporate-Tax-Skill.git
 	branch = main
-[submodule "Remotion-skills"]
-	path = Remotion-skills
-	url = https://github.com/moses-y/Remotion-skills.git
-	branch = main
-[submodule "ResumeSkills"]
-	path = ResumeSkills
-	url = https://github.com/moses-y/ResumeSkills.git
-	branch = main
-[submodule "SciAgent-Skills"]
-	path = SciAgent-Skills
-	url = https://github.com/moses-y/SciAgent-Skills.git
-	branch = main
 [submodule "scientific-agent-skills"]
 	path = scientific-agent-skills
 	url = https://github.com/moses-y/scientific-agent-skills.git
@@ -197,10 +205,6 @@
 [submodule "skill-foundry"]
 	path = skill-foundry
 	url = https://github.com/moses-y/skill-foundry.git
-	branch = main
-[submodule "SkillNet"]
-	path = SkillNet
-	url = https://github.com/moses-y/SkillNet.git
 	branch = main
 [submodule "skills"]
 	path = skills
@@ -225,10 +229,6 @@
 [submodule "startup-skill"]
 	path = startup-skill
 	url = https://github.com/moses-y/startup-skill.git
-	branch = main
-[submodule "SwiftUI-Agent-Skill"]
-	path = SwiftUI-Agent-Skill
-	url = https://github.com/moses-y/SwiftUI-Agent-Skill.git
 	branch = main
 [submodule "taste-skill"]
 	path = taste-skill
