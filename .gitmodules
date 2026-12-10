@@ -138,6 +138,10 @@
 	path = elasticsearch-skill
 	url = https://github.com/moses-y/elasticsearch-skill.git
 	branch = main
+[submodule "ffmpeg-skill"]
+	path = ffmpeg-skill
+	url = https://github.com/moses-y/ffmpeg-skill.git
+	branch = main
 [submodule "flyai-skill"]
 	path = flyai-skill
 	url = https://github.com/moses-y/flyai-skill.git
@@ -233,6 +237,10 @@
 [submodule "taste-skill"]
 	path = taste-skill
 	url = https://github.com/moses-y/taste-skill.git
+	branch = main
+[submodule "threejs-game-skills"]
+	path = threejs-game-skills
+	url = https://github.com/moses-y/threejs-game-skills.git
 	branch = main
 [submodule "threejs-skills"]
 	path = threejs-skills

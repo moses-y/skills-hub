@@ -42,6 +42,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`developer-skill-pack`](developer-skill-pack) | [moses-y/developer-skill-pack](https://github.com/moses-y/developer-skill-pack) |
 | [`drawio-skill`](drawio-skill) | [moses-y/drawio-skill](https://github.com/moses-y/drawio-skill) |
 | [`elasticsearch-skill`](elasticsearch-skill) | [moses-y/elasticsearch-skill](https://github.com/moses-y/elasticsearch-skill) |
+| [`ffmpeg-skill`](ffmpeg-skill) | [moses-y/ffmpeg-skill](https://github.com/moses-y/ffmpeg-skill) |
 | [`flyai-skill`](flyai-skill) | [moses-y/flyai-skill](https://github.com/moses-y/flyai-skill) |
 | [`inkworks-skill`](inkworks-skill) | [moses-y/inkworks-skill](https://github.com/moses-y/inkworks-skill) |
 | [`last30days-skill`](last30days-skill) | [moses-y/last30days-skill](https://github.com/moses-y/last30days-skill) |
@@ -66,9 +67,10 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`spark-cli-skills`](spark-cli-skills) | [moses-y/spark-cli-skills](https://github.com/moses-y/spark-cli-skills) |
 | [`startup-skill`](startup-skill) | [moses-y/startup-skill](https://github.com/moses-y/startup-skill) |
 | [`taste-skill`](taste-skill) | [moses-y/taste-skill](https://github.com/moses-y/taste-skill) |
+| [`threejs-game-skills`](threejs-game-skills) | [moses-y/threejs-game-skills](https://github.com/moses-y/threejs-game-skills) |
 | [`threejs-skills`](threejs-skills) | [moses-y/threejs-skills](https://github.com/moses-y/threejs-skills) |
 | [`ui-ux-pro-max-skill`](ui-ux-pro-max-skill) | [moses-y/ui-ux-pro-max-skill](https://github.com/moses-y/ui-ux-pro-max-skill) |
 | [`x-research-skill`](x-research-skill) | [moses-y/x-research-skill](https://github.com/moses-y/x-research-skill) |
 | [`youtube-skills`](youtube-skills) | [moses-y/youtube-skills](https://github.com/moses-y/youtube-skills) |
 
-63 members.
+65 members.
