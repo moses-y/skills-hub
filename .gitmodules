@@ -158,6 +158,10 @@
 	path = lich-skills
 	url = https://github.com/moses-y/lich-skills.git
 	branch = main
+[submodule "mechanical-engineering-skills"]
+	path = mechanical-engineering-skills
+	url = https://github.com/moses-y/mechanical-engineering-skills.git
+	branch = main
 [submodule "medical-research-skills"]
 	path = medical-research-skills
 	url = https://github.com/moses-y/medical-research-skills.git

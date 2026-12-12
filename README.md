@@ -47,6 +47,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`inkworks-skill`](inkworks-skill) | [moses-y/inkworks-skill](https://github.com/moses-y/inkworks-skill) |
 | [`last30days-skill`](last30days-skill) | [moses-y/last30days-skill](https://github.com/moses-y/last30days-skill) |
 | [`lich-skills`](lich-skills) | [moses-y/lich-skills](https://github.com/moses-y/lich-skills) |
+| [`mechanical-engineering-skills`](mechanical-engineering-skills) | [moses-y/mechanical-engineering-skills](https://github.com/moses-y/mechanical-engineering-skills) |
 | [`medical-research-skills`](medical-research-skills) | [moses-y/medical-research-skills](https://github.com/moses-y/medical-research-skills) |
 | [`mengto-skills`](mengto-skills) | [moses-y/mengto-skills](https://github.com/moses-y/mengto-skills) |
 | [`mercury-agent-skills`](mercury-agent-skills) | [moses-y/mercury-agent-skills](https://github.com/moses-y/mercury-agent-skills) |
@@ -73,4 +74,4 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`x-research-skill`](x-research-skill) | [moses-y/x-research-skill](https://github.com/moses-y/x-research-skill) |
 | [`youtube-skills`](youtube-skills) | [moses-y/youtube-skills](https://github.com/moses-y/youtube-skills) |
 
-65 members.
+66 members.
