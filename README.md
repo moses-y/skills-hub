@@ -28,6 +28,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`ai-design-skills`](ai-design-skills) | [moses-y/ai-design-skills](https://github.com/moses-y/ai-design-skills) |
 | [`ai-image-prompts-skill`](ai-image-prompts-skill) | [moses-y/ai-image-prompts-skill](https://github.com/moses-y/ai-image-prompts-skill) |
 | [`anatomy-skill`](anatomy-skill) | [moses-y/anatomy-skill](https://github.com/moses-y/anatomy-skill) |
+| [`anchor-modeling-skill`](anchor-modeling-skill) | [moses-y/anchor-modeling-skill](https://github.com/moses-y/anchor-modeling-skill) |
 | [`andrej-karpathy-skills`](andrej-karpathy-skills) | [moses-y/andrej-karpathy-skills](https://github.com/moses-y/andrej-karpathy-skills) |
 | [`android-reverse-engineering-skill`](android-reverse-engineering-skill) | [moses-y/android-reverse-engineering-skill](https://github.com/moses-y/android-reverse-engineering-skill) |
 | [`appllama-skills`](appllama-skills) | [moses-y/appllama-skills](https://github.com/moses-y/appllama-skills) |
@@ -74,4 +75,4 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`x-research-skill`](x-research-skill) | [moses-y/x-research-skill](https://github.com/moses-y/x-research-skill) |
 | [`youtube-skills`](youtube-skills) | [moses-y/youtube-skills](https://github.com/moses-y/youtube-skills) |
 
-66 members.
+67 members.

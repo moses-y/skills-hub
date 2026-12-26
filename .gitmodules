@@ -82,6 +82,10 @@
 	path = anatomy-skill
 	url = https://github.com/moses-y/anatomy-skill.git
 	branch = main
+[submodule "anchor-modeling-skill"]
+	path = anchor-modeling-skill
+	url = https://github.com/moses-y/anchor-modeling-skill.git
+	branch = main
 [submodule "andrej-karpathy-skills"]
 	path = andrej-karpathy-skills
 	url = https://github.com/moses-y/andrej-karpathy-skills.git
