@@ -242,6 +242,10 @@
 	path = startup-skill
 	url = https://github.com/moses-y/startup-skill.git
 	branch = main
+[submodule "superdesign-skill"]
+	path = superdesign-skill
+	url = https://github.com/moses-y/superdesign-skill.git
+	branch = main
 [submodule "taste-skill"]
 	path = taste-skill
 	url = https://github.com/moses-y/taste-skill.git

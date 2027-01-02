@@ -68,6 +68,7 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`skillz`](skillz) | [moses-y/skillz](https://github.com/moses-y/skillz) |
 | [`spark-cli-skills`](spark-cli-skills) | [moses-y/spark-cli-skills](https://github.com/moses-y/spark-cli-skills) |
 | [`startup-skill`](startup-skill) | [moses-y/startup-skill](https://github.com/moses-y/startup-skill) |
+| [`superdesign-skill`](superdesign-skill) | [moses-y/superdesign-skill](https://github.com/moses-y/superdesign-skill) |
 | [`taste-skill`](taste-skill) | [moses-y/taste-skill](https://github.com/moses-y/taste-skill) |
 | [`threejs-game-skills`](threejs-game-skills) | [moses-y/threejs-game-skills](https://github.com/moses-y/threejs-game-skills) |
 | [`threejs-skills`](threejs-skills) | [moses-y/threejs-skills](https://github.com/moses-y/threejs-skills) |
@@ -75,4 +76,4 @@ Clone with `git clone --recurse-submodules`, or `git submodule update --init <fo
 | [`x-research-skill`](x-research-skill) | [moses-y/x-research-skill](https://github.com/moses-y/x-research-skill) |
 | [`youtube-skills`](youtube-skills) | [moses-y/youtube-skills](https://github.com/moses-y/youtube-skills) |
 
-67 members.
+68 members.
